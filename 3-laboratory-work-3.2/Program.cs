@@ -63,7 +63,7 @@ namespace lab03_02
         static void Main(string[] args)
         {
             Car car1 = new Car("Ford Focus", "v4", 180);
-            Car car2 = new Car("Opel Astra", "v3", 150);
+            Car car2 = new Car("Opel Astra", "v2", 150);
             Console.WriteLine(car1.ToString());
             Console.WriteLine(car1 == car2);
 
